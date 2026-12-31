@@ -1,0 +1,10 @@
+COMO ABRIR: descompacte e dê dois cliques em index.html.
+
+IMAGENS: coloque em img/bots/ com o nome em minúsculas (.webp .jpg .jpeg .png).
+ryuh, yuta, morte, cypher, hades, kyotaro, dyle, ayukanji, gal, lankay
+Só falta kyotaro.*. Ao trocar uma imagem, apague a antiga.
+
+DESCRIÇÕES: abra js/bots.js e escreva entre as crases de cada BOT.
+foco: '50% 25%' ajusta o corte do card (horizontal, vertical).
+
+DECORAÇÃO: img/decor/ (a lista do mural está em index.html).
